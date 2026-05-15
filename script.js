@@ -1,0 +1,1 @@
+const quotes=["Yoga is the journey of the self.","Breathe deeply and live consciously.","Health is harmony between body and mind.","Yoga adds life to your years."];const q=document.getElementById("quote");if(q){q.textContent=quotes[Math.floor(Math.random()*quotes.length)];}
